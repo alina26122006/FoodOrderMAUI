@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FoodOrderMAUI.Views.ProfilePage"
+             Title="Профиль">
+
+    <VerticalStackLayout Padding="20" Spacing="20">
+
+        <Label Text="Профиль пользователя"
+               FontSize="24"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"/>
+
+        <Frame BackgroundColor="White"
+               CornerRadius="15"
+               Padding="20"
+               HasShadow="True">
+            <VerticalStackLayout Spacing="15">
+
+                <Label Text="Администратор"
+                       FontSize="18"
+                       FontAttributes="Bold"/>
+
+                <Label Text="admin@mukhambetova.kz"
+                       FontSize="14"/>
+
+                <Button Text="Мои заказы"
+                        BackgroundColor="#FF6B35"
+                        TextColor="White"
+                        CornerRadius="10"
+                        Clicked="OnMyOrdersClicked"/>
+
+                <Button Text="Выйти"
+                        BackgroundColor="#FF6B35"
+                        TextColor="White"
+                        CornerRadius="10"
+                        Clicked="OnLogoutClicked"/>
+
+            </VerticalStackLayout>
+        </Frame>
+
+    </VerticalStackLayout>
+
+</ContentPage>

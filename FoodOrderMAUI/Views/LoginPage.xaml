@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FoodOrderMAUI.Views.LoginPage"
+             Title="Вход в систему">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="25" Padding="30,60,30,30">
+
+            <!-- Логотип и заголовок -->
+            <VerticalStackLayout Spacing="10">
+                <Label Text="🍕 Food Delivery" 
+                       FontSize="32" 
+                       FontAttributes="Bold"
+                       HorizontalOptions="Center"
+                       TextColor="#FF6B35"/>
+                <Label Text="Система заказа еды" 
+                       FontSize="16"
+                       HorizontalOptions="Center"
+                       TextColor="Gray"/>
+            </VerticalStackLayout>
+
+            <!-- Поля ввода -->
+            <VerticalStackLayout Spacing="15">
+                <!-- Email -->
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Email адрес" FontSize="14"/>
+                    <Entry x:Name="EmailEntry" 
+                           Placeholder="example@mail.kz"
+                           Keyboard="Email"
+                           TextChanged="OnEntryTextChanged"/>
+                </VerticalStackLayout>
+
+                <!-- Пароль -->
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Пароль" FontSize="14"/>
+                    <Entry x:Name="PasswordEntry" 
+                           Placeholder="Введите пароль"
+                           IsPassword="True"
+                           TextChanged="OnEntryTextChanged"/>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <!-- Кнопки -->
+            <VerticalStackLayout Spacing="15">
+                <!-- Кнопка входа -->
+                <Button x:Name="LoginButton" 
+                        Text="ВОЙТИ" 
+                        BackgroundColor="#FF6B35"
+                        TextColor="White"
+                        CornerRadius="10"
+                        HeightRequest="50"
+                        FontSize="16"
+                        FontAttributes="Bold"
+                        Clicked="OnLoginClicked"
+                        IsEnabled="False"/>
+
+                <!-- Кнопка регистрации -->
+                <Button Text="Создать новый аккаунт" 
+                        BackgroundColor="Transparent"
+                        TextColor="#FF6B35"
+                        Clicked="OnRegisterClicked"/>
+            </VerticalStackLayout>
+
+            <!-- Индикатор загрузки -->
+            <ActivityIndicator x:Name="LoadingIndicator"
+                               IsRunning="False"
+                               Color="#FF6B35"
+                               IsVisible="False"/>
+
+            <!-- Сообщение об ошибке -->
+            <Label x:Name="ErrorLabel"
+                   TextColor="Red"
+                   FontSize="14"
+                   HorizontalOptions="Center"
+                   IsVisible="False"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

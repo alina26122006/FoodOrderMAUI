@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FoodOrderMAUI.Views.CartPage"
+             Title="Корзина">
+
+    <Grid RowDefinitions="*, Auto">
+
+        <!-- Пустая корзина -->
+        <VerticalStackLayout Grid.Row="0"
+                             HorizontalOptions="Center"
+                             VerticalOptions="Center"
+                             Spacing="20"
+                             IsVisible="True">
+            <Image Source="cart_empty.png"
+                   WidthRequest="100"
+                   HeightRequest="100"/>
+            <Label Text="Корзина пуста"
+                   FontSize="20"
+                   FontAttributes="Bold"/>
+            <Label Text="Добавьте блюда из меню ресторана"
+                   FontSize="14"
+                   TextColor="Gray"/>
+            <Button Text="Перейти к ресторанам"
+                    BackgroundColor="#FF6B35"
+                    TextColor="White"
+                    CornerRadius="10"
+                    WidthRequest="200"
+                    Clicked="OnGoToRestaurantsClicked"/>
+        </VerticalStackLayout>
+
+        <!-- Кнопка назад -->
+        <Button Grid.Row="1"
+                Text="Назад"
+                BackgroundColor="#FF6B35"
+                TextColor="White"
+                CornerRadius="10"
+                Margin="20"
+                Clicked="OnBackClicked"/>
+
+    </Grid>
+
+</ContentPage>

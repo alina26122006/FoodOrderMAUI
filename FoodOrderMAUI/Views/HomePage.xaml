@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FoodOrderMAUI.Views.HomePage"
+             Title="Главная">
+
+    <Grid RowDefinitions="Auto, *">
+
+        <!-- Шапка -->
+        <Frame Grid.Row="0" 
+               BackgroundColor="#FF6B35"
+               Padding="20"
+               CornerRadius="0">
+            <HorizontalStackLayout Spacing="15">
+                <Image Source="food_icon.png" 
+                       WidthRequest="40" 
+                       HeightRequest="40"/>
+                <Label Text="Food Delivery" 
+                       FontSize="24" 
+                       TextColor="White"
+                       FontAttributes="Bold"
+                       VerticalOptions="Center"/>
+            </HorizontalStackLayout>
+        </Frame>
+
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Spacing="25" Padding="20">
+
+                <Frame BackgroundColor="#FFF5E6" 
+                       CornerRadius="15"
+                       Padding="20">
+                    <VerticalStackLayout Spacing="10">
+                        <Label Text="Добро пожаловать!" 
+                               FontSize="20" 
+                               FontAttributes="Bold"/>
+                        <Label Text="Заказывайте еду из любимых ресторанов" 
+                               FontSize="14"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Grid ColumnDefinitions="*, *" RowDefinitions="Auto, Auto" 
+                      ColumnSpacing="15" RowSpacing="15">
+
+                    <Frame Grid.Column="0" Grid.Row="0"
+                           BackgroundColor="White"
+                           CornerRadius="15"
+                           Padding="15"
+                           HasShadow="True">
+                        <VerticalStackLayout Spacing="10" 
+                                             HorizontalOptions="Center">
+                            <Image Source="restaurant_icon.png" 
+                                   WidthRequest="50" 
+                                   HeightRequest="50"/>
+                            <Label Text="Рестораны" 
+                                   FontSize="14" 
+                                   HorizontalOptions="Center"/>
+                            <Button Text="Смотреть" 
+                                    BackgroundColor="#FF6B35"
+                                    TextColor="White"
+                                    CornerRadius="10"
+                                    Clicked="OnRestaurantsClicked"/>
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <Frame Grid.Column="1" Grid.Row="0"
+                           BackgroundColor="White"
+                           CornerRadius="15"
+                           Padding="15"
+                           HasShadow="True">
+                        <VerticalStackLayout Spacing="10" 
+                                             HorizontalOptions="Center">
+                            <Image Source="orders_icon.png" 
+                                   WidthRequest="50" 
+                                   HeightRequest="50"/>
+                            <Label Text="Мои заказы" 
+                                   FontSize="14" 
+                                   HorizontalOptions="Center"/>
+                            <Button Text="Смотреть" 
+                                    BackgroundColor="#FF6B35"
+                                    TextColor="White"
+                                    CornerRadius="10"
+                                    Clicked="OnMyOrdersClicked"/>
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <Frame Grid.Column="0" Grid.Row="1"
+                           BackgroundColor="White"
+                           CornerRadius="15"
+                           Padding="15"
+                           HasShadow="True">
+                        <VerticalStackLayout Spacing="10" 
+                                             HorizontalOptions="Center">
+                            <Image Source="cart_icon.png" 
+                                   WidthRequest="50" 
+                                   HeightRequest="50"/>
+                            <Label Text="Корзина" 
+                                   FontSize="14" 
+                                   HorizontalOptions="Center"/>
+                            <Button Text="Перейти" 
+                                    BackgroundColor="#FF6B35"
+                                    TextColor="White"
+                                    CornerRadius="10"
+                                    Clicked="OnCartClicked"/>
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <Frame Grid.Column="1" Grid.Row="1"
+                           BackgroundColor="White"
+                           CornerRadius="15"
+                           Padding="15"
+                           HasShadow="True">
+                        <VerticalStackLayout Spacing="10" 
+                                             HorizontalOptions="Center">
+                            <Image Source="profile_icon.png" 
+                                   WidthRequest="50" 
+                                   HeightRequest="50"/>
+                            <Label Text="Профиль" 
+                                   FontSize="14" 
+                                   HorizontalOptions="Center"/>
+                            <Button Text="Перейти" 
+                                    BackgroundColor="#FF6B35"
+                                    TextColor="White"
+                                    CornerRadius="10"
+                                    Clicked="OnProfileClicked"/>
+                        </VerticalStackLayout>
+                    </Frame>
+
+                </Grid>
+
+                <Frame BackgroundColor="#E8F5E9" 
+                       CornerRadius="15"
+                       Padding="20">
+                    <VerticalStackLayout Spacing="10">
+                        <Label Text="🔥 Акции недели" 
+                               FontSize="18" 
+                               FontAttributes="Bold"/>
+                        <Label Text="• Скидка 20% на первую заказ" 
+                               FontSize="14"/>
+                        <Label Text="• Бесплатная доставка от 3000" 
+                               FontSize="14"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+    </Grid>
+
+</ContentPage>
